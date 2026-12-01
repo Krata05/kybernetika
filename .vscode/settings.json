@@ -4,6 +4,11 @@
             "path": "raspberry/programko/blink.py",
             "envManager": "ms-python.python:venv",
             "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "raspberry/1_pico/blink.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
         }
     ],
     "python.languageServer": "Pylance",
