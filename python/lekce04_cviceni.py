@@ -61,7 +61,7 @@ for item in muj_list:
     print(item)
 
 
-#uloha 5: vytvorte list 5 libovolnych cisel a vypiste nejvyssi  cislo ze seznamu
+#uloha 5: vytvorte list 5 libovolnych cisel a vypiste 2 nejvyssi cisla ze seznamu
 print(10*"*")
 
 
